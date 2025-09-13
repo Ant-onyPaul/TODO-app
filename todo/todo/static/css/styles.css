@@ -1,0 +1,193 @@
+body {
+    background-color: #162447;
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.signup-login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+.signup-box {
+    background: #252525;
+    border-radius: 16px;
+    box-shadow: 0 8px 42px rgba(0,0,0,0.18);
+    max-width: 540px;
+    width: 100%;
+    padding: 50px 30px 48px 30px;
+    margin: 0 auto;
+}
+
+.heading {
+    font-size: 2.6rem;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 26px;
+}
+
+h1 {
+    color: #fff;
+    font-size: 2.2rem;
+    font-weight: 700;
+    text-align: center;
+    margin: 10px 0 26px 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.inp {
+    outline: none;
+    background: none;
+    border: 2px solid #8758ff;
+    padding: 1rem 1.4rem;
+    margin-bottom: 15px;
+    width: 95%;
+    max-width: 420px;
+    color: #fff;
+    font-size: 1.18rem;
+    border-radius: 10px;
+}
+
+.inp::placeholder {
+    color: #ffffff4d;
+    font-size: 1.18rem;
+}
+
+.submit-button {
+    background: #8758ff;
+    color: #fff;
+    border: none;
+    padding: 0.85rem 2rem;
+    border-radius: 10px;
+    font-size: 1.15rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 0;
+    transition: box-shadow 0.2s;
+}
+
+.submit-button:hover {
+    box-shadow: 0 0 12px #8758ff;
+    background: #6c48c7;
+}
+
+.scr {
+    max-height: 540px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.scr::-webkit-scrollbar { width: 0; }
+
+.Todo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffff00a9;
+    color: #252525;
+    padding: 22px 24px;
+    border-radius: 13px;
+    margin-bottom: 15px;
+    font-size: 1.22rem;
+    font-weight: 600;
+    box-shadow: 0 3px 9px rgba(0,0,0,0.11);
+    transition: transform 0.11s;
+}
+
+.Todo:hover {
+    transform: scale(1.018);
+}
+
+.Todo h5 {
+    margin: 0 16px 0 0;
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: #252525;
+}
+
+.Todo p {
+    margin: 0 18px 0 0;
+    flex: 1;
+    color: #252525;
+    font-size: 1.18rem;
+    text-align: left;
+    word-break: break-word;
+    font-weight: 500;
+}
+
+.Todo div {
+    display: flex;
+    gap: 16px;
+}
+
+.Todo a {
+    color: #252525;
+    font-size: 1.26rem;
+    padding: 0 8px;
+    transition: color 0.13s;
+}
+
+.Todo a:hover {
+    color: #8758ff;
+}
+
+.fa-right-from-bracket {
+    display: block;
+    color: #fff;
+    font-size: 1.49rem;
+    margin: 0 auto 28px auto;
+    text-align: center;
+}
+
+@media screen and (max-width: 700px) {
+    .signup-box {
+        max-width: 99vw;
+        padding: 10vw 2vw 10vw 2vw;
+    }
+    .inp {
+        max-width: 98vw;
+    }
+}
+ .anca {
+  font-size: 25px;
+    margin-top: 7px;
+     margin-left: -68px; 
+     margin-right: -41px;
+    
+  
+  
+} 
+
+.sign {
+    color: #fff;
+    font-size: 1.8rem;
+    cursor: pointer;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sign:hover {
+    color: #8758ff;
+}
+.heads{
+  display: flex;
+    justify-content: space-evenly;
+}
